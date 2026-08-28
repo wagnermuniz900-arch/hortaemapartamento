@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horta em Apartamento | Guia de Wagner Muniz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .serif { font-family: 'Playfair Display', serif; }
+        .bg-cream { background-color: #fdfcf9; }
+        .text-botanic { color: #1a3a3a; }
+        .bg-botanic { background-color: #1a3a3a; }
+        .accent-terracotta { color: #b56952; }
+        .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.3); }
+        .hero-gradient { background: linear-gradient(180deg, #fdfcf9 0%, #e8f0e8 100%); }
+        .card-hover:hover { transform: translateY(-10px); transition: all 0.4s ease; }
+    </style>
+</head>
+<body class="bg-cream text-botanic antialiased">
+
+    <!-- Hero Section -->
+    <header class="hero-gradient min-h-screen flex flex-col items-center pt-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <!-- Imagem de Capa Magnífica -->
+            <div class="relative inline-block mb-12">
+                <div class="absolute -inset-4 bg-botanic opacity-10 rounded-full blur-3xl"></div>
+                <img src="https://hotmart.s3.amazonaws.com/product_pictures/61e12e2c-7813-4572-92f4-3d06e9a24269/ChatGPTImage8dejulde202619_28_41.png" 
+                     alt="Ebook Horta em Apartamento" 
+                     class="relative z-10 w-full max-w-lg mx-auto rounded-2xl shadow-[0_35px_60px_-15px_rgba(26,58,58,0.3)] border border-white/50">
+            </div>
+
+            <span class="inline-block px-4 py-1.5 bg-white text-botanic border border-botanic/20 rounded-full text-xs font-bold uppercase tracking-widest mb-6">
+                Arquitetura do Bem-Estar Urbano
+            </span>
+            
+            <h1 class="serif text-5xl md:text-7xl font-bold leading-tight mb-8">
+                Transforme sua <span class="italic accent-terracotta">sacada</span> em uma colheita de vida.
+            </h1>
+            
+            <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+                O manual definitivo para cultivar alimentos orgânicos, ervas medicinais e saúde mental em poucos metros quadrados. Sem quintal, sem radicalismo, apenas <span class="font-bold">resultados reais</span>.
+            </p>
+
+            <a href="https://pay.hotmart.com/W106460210P" 
+               class="bg-botanic text-white px-12 py-6 rounded-full text-lg font-bold shadow-2xl hover:bg-slate-800 transition-all transform hover:scale-105 inline-flex items-center gap-3">
+                BAIXAR O GUIA AGORA <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </a>
+            
+            <div class="mt-8 flex justify-center gap-8 text-slate-400">
+                <div class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-green-600"></i> <span class="text-xs font-bold uppercase tracking-tighter">Acesso Vitalício</span></div>
+                <div class="flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-green-600"></i> <span class="text-xs font-bold uppercase tracking-tighter">Compra Segura</span></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stat Grid: Por que o Apartamento? -->
+    <section class="py-24 bg-white border-y border-slate-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="space-y-6">
+                    <h2 class="serif text-4xl font-bold accent-terracotta leading-tight italic">
+                        O metros quadrados não limitam o frescor do seu prato.
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed italic text-lg">
+                        Mudar para a cidade nos afastou da terra, mas não da nossa biologia. Hortas em apartamentos são a ferramenta mais poderosa de biofilia moderna: elas purificam o ar, reduzem a temperatura do ambiente e garantem que o seu tempero não veio de uma embalagem plástica cheia de sódio.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 pt-6">
+                        <div class="p-4 bg-cream rounded-xl">
+                            <span class="block text-3xl font-black text-botanic">100%</span>
+                            <span class="text-xs uppercase font-bold text-slate-400">Orgânico Real</span>
+                        </div>
+                        <div class="p-4 bg-cream rounded-xl">
+                            <span class="block text-3xl font-black text-botanic">20 min</span>
+                            <span class="text-xs uppercase font-bold text-slate-400">Cuidado Semanal</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-botanic p-10 rounded-[3rem] text-white space-y-8">
+                    <div class="flex gap-4">
+                        <i data-lucide="sun" class="w-8 h-8 accent-terracotta shrink-0"></i>
+                        <div>
+                            <h4 class="font-bold text-xl">Luz e Orientação</h4>
+                            <p class="text-slate-400 text-sm">Entenda como posicionar seus vasos conforme a incidência solar da sua janela.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i data-lucide="droplets" class="w-8 h-8 accent-terracotta shrink-0"></i>
+                        <div>
+                            <h4 class="font-bold text-xl">Hidratação Inteligente</h4>
+                            <p class="text-slate-400 text-sm">Técnicas de rega que evitam sujeira e mantêm a planta nutrida sem encharcar.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i data-lucide="leaf" class="w-8 h-8 accent-terracotta shrink-0"></i>
+                        <div>
+                            <h4 class="font-bold text-xl">Nutrição do Solo</h4>
+                            <p class="text-slate-400 text-sm">Como preparar substratos ricos em apartamentos usando resíduos simples.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- "O que você vai encontrar" - Gráfico rico -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="serif text-4xl md:text-5xl font-bold mb-4 italic">Conteúdo Curado & Técnico</h2>
+                <p class="text-slate-400 uppercase tracking-widest text-xs font-bold">Investigação digital por Wagner Muniz</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="glass p-8 rounded-3xl card-hover">
+                    <h3 class="font-black text-4xl mb-4 opacity-10">01</h3>
+                    <h4 class="font-bold text-lg mb-2">Pequenos Vasos, Grandes Resultados</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">A escolha do recipiente ideal para o crescimento das raízes em espaços confinados.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl card-hover">
+                    <h3 class="font-black text-4xl mb-4 opacity-10">02</h3>
+                    <h4 class="font-bold text-lg mb-2">Ervas de Alta Performance</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">Quais espécies se adaptam melhor ao microclima de apartamentos urbanos.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl card-hover border-botanic/20">
+                    <h3 class="font-black text-4xl mb-4 accent-terracotta opacity-40">03</h3>
+                    <h4 class="font-bold text-lg mb-2">Prevenção Natural de Pragas</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">Proteja suas plantas sem veneno. Métodos seguros para sua família e pets.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl card-hover">
+                    <h3 class="font-black text-4xl mb-4 opacity-10">04</h3>
+                    <h4 class="font-bold text-lg mb-2">Receitas de Imunidade</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">Como utilizar sua colheita para potencializar sua saúde e longevidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Author Section - Premium Profile -->
+    <section class="py-24 bg-slate-50 px-6 overflow-hidden">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-16 relative">
+            <div class="w-64 h-64 rounded-full bg-botanic flex items-center justify-center shadow-2xl relative z-10 shrink-0">
+                <span class="text-white serif text-7xl font-bold italic">WM</span>
+                <div class="absolute -inset-4 border-2 border-botanic/10 rounded-full animate-pulse"></div>
+            </div>
+            <div class="relative z-10">
+                <h3 class="serif text-3xl font-bold mb-6 italic accent-terracotta">O Pesquisador por trás do Método</h3>
+                <div class="space-y-6 text-slate-700 text-lg font-light leading-relaxed">
+                    <p>
+                        <strong>Wagner Muniz</strong> não é um agricultor tradicional, mas um <span class="font-bold text-botanic underline decoration-terracotta">Pesquisador Digital</span> focado na convergência entre tecnologia, biologia e bem-estar.
+                    </p>
+                    <p>
+                        Sua missão é filtrar o excesso de informação e entregar apenas o que funciona para o habitante das grandes metrópoles. Wagner dedica-se a investigar como a jardinagem doméstica pode reverter o estresse da vida hiperconectada, provendo uma alimentação pura e funcional diretamente da janela do seu lar.
+                    </p>
+                </div>
+                <div class="mt-8 flex gap-4">
+                    <span class="bg-white px-4 py-2 rounded-lg text-xs font-bold border border-slate-200">Pesquisador Digital</span>
+                    <span class="bg-white px-4 py-2 rounded-lg text-xs font-bold border border-slate-200">Especialista em Hortas Urbanas</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA - Oferta de Alto Valor -->
+    <section class="py-32 px-6 bg-white relative overflow-hidden">
+        <div class="max-w-3xl mx-auto text-center relative z-10">
+            <h2 class="serif text-5xl md:text-6xl font-bold mb-12 italic">Comece seu oásis hoje.</h2>
+            
+            <div class="bg-cream p-12 rounded-[3rem] border border-botanic/10 shadow-sm mb-12">
+                <p class="text-slate-400 uppercase tracking-widest text-xs font-black mb-4">Investimento em Saúde</p>
+                <div class="flex flex-col items-center justify-center mb-8">
+                    <span class="text-slate-300 line-through text-2xl font-light">R$ 67,00</span>
+                    <div class="flex items-start gap-1">
+                        <span class="text-2xl mt-4 font-bold">R$</span>
+                        <span class="text-9xl font-black tracking-tighter text-botanic">27</span>
+                        <span class="text-2xl mt-4 font-bold">,00</span>
+                    </div>
+                </div>
+
+                <a href="https://pay.hotmart.com/W106460210P" 
+                   class="bg-botanic text-white w-full py-7 rounded-2xl text-2xl font-black shadow-[0_20px_50px_rgba(26,58,58,0.2)] hover:bg-slate-800 transition-all uppercase tracking-widest mb-6 block">
+                    QUERO O ACESSO IMEDIATO
+                </a>
+                
+                <p class="text-sm text-slate-500 italic">"Pelo valor de dois cafés, garanta a saúde da sua família por toda a vida."</p>
+            </div>
+
+            <div class="flex flex-col items-center gap-6">
+                <img src="https://hotmart.s3.amazonaws.com/checkout/img/compra-segura-white.png" class="h-8 grayscale brightness-0 opacity-30" alt="Hotmart">
+                <div class="flex gap-4 items-center text-slate-400">
+                    <i data-lucide="badge-check" class="w-5 h-5 text-green-600"></i>
+                    <span class="text-xs font-bold uppercase">7 Dias de Garantia Incondicional</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Footer -->
+    <footer class="py-16 bg-botanic text-white/50 text-center text-xs uppercase tracking-[0.3em] border-t border-white/5">
+        <p class="mb-4">© 2025 Wagner Muniz • Pesquisa em Vitalidade Urbana</p>
+        <div class="flex justify-center gap-8 font-bold">
+            <a href="https://go.hotmart.com/W106460210P?dp=1" class="hover:text-white transition-colors">Site Oficial</a>
+            <a href="#" class="hover:text-white transition-colors">Termos</a>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
